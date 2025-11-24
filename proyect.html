@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naturaleza</title>
+
+<style>
+  body {
+    background-image: url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e");
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    font-family: Arial;
+  }
+
+  /* TÍTULO */
+  h1 {
+    text-align: center;
+    font-size: 48px;
+    color: #00eaff;
+    text-shadow: 0 0 15px black;
+    font-weight: 900;
+    margin-top: 30px;
+  }
+
+  .parrafo {
+    width: 60%;
+    margin: 20px auto;
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  /* Animación */
+  .movimiento {
+    animation: mover 5s infinite alternate;
+  }
+
+  @keyframes mover {
+    from { transform: translateX(0); }
+    to { transform: translateX(50px); }
+  }
+
+  img.mov {
+    display: block;
+    margin: auto;
+    width: 300px;
+    animation: mover 5s infinite alternate;
+  }
+
+  iframe {
+    display: block;
+    margin: 0 auto;
+	}
+  
+
+  .formulario {
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+  }
+</style>
+</head>
+<body>
+
+<h1 class="movimiento">MAGNIFY NATURE</h1>
+
+<img class="mov" src="https://plus.unsplash.com/premium_photo-1709579654090-3f3ca8f8416b?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bmF0dXJhbGV6YSUyMHBhaXNhamV8ZW58MHx8MHx8fDA%3D">
+
+<!-- PÁRRAFO 1 -->
+<div class="parrafo">
+<p>
+La naturaleza es un sistema perfecto que brinda vida a los seres que habitan el planeta.<br>
+Cada árbol, cada río y cada organismo cumple una función invaluable.<br>
+Sin la naturaleza, simplemente no existiríamos.<br>
+Los bosques purifican el aire que respiramos cada día.<br>
+Los océanos regulan el clima y son hogar de miles de especies.<br>
+Por eso debemos proteger la tierra que nos sustenta.
+</p>
+</div>
+
+<!-- PÁRRAFO 2 -->
+<div class="parrafo">
+<p>
+La conexión entre el ser humano y la naturaleza se ha ido perdiendo.<br>
+Hoy, más que nunca, es necesario regresar a lo esencial.<br>
+Caminar descalzo en la tierra y escuchar el viento entre los árboles.<br>
+Sentir la energía del sol y el sonido del agua fluyendo.<br>
+Cada parte del mundo natural tiene algo que ofrecer.<br>
+La naturaleza es el refugio que muchos olvidaron.
+</p>
+</div>
+
+<!-- VIDEO -->
+
+
+<video controls width="500" style="display:block;margin: 0 auto;" >
+   <source src="viede.mp4" type="video/mp4">
+ tu navegador no soporta 
+</video> 
+<!-- PÁRRAFO 3 -->
+<div class="parrafo">
+<p>
+La vida moderna nos hace olvidar lo que realmente importa.<br>
+Pero siempre existe la opción de reconectar con el planeta.<br>
+Un simple paseo entre árboles puede cambiar tu día.<br>
+El respeto a la Tierra comienza con pequeñas acciones.<br>
+Cada especie es parte de un equilibrio perfecto.<br>
+Cuidar la naturaleza es cuidar nuestra propia existencia.
+</p>
+</div>
+
+
+<!-- FORMULARIOS -->
+<div class="formulario">
+
+<h2>Formularios</h2>
+<form action="mailto:profediaz@gmail.com" method="post" enctype="text/plain">
+  <label>Nombre:</label>
+  <input type="text" name="nombre"><br><br>
+
+  <label>Correo:</label>
+  <input type="email" name="correo"><br><br>
+
+  <label>Contraseña:</label>
+  <input type="password" name="password"><br><br>
+
+  <label>Acepto términos:</label>
+  <input type="checkbox" name="terminos"><br><br>
+
+  <label>Sexo:</label>
+  <input type="radio" name="sexo" value="Hombre"> Hombre
+  <input type="radio" name="sexo" value="Mujer"> Mujer <br><br>
+
+  <label>País:</label>
+  <select name="pais">
+    <option>México</option>
+    <option>Argentina</option>
+    <option>España</option>
+  </select><br><br>
+
+  <textarea name="mensaje" placeholder="Escribe algo"></textarea><br><br>
+
+  <input type="submit" value="Enviar">
+</form>
+
+
+
+
+</div>
+
+<!-- IMAGEN CON LINK -->
+<center>
+<a href="image.html" target="naturaleza">
+  <img src="https://mott.pe/noticias/wp-content/uploads/2019/03/los-50-paisajes-maravillosos-del-mundo-para-tomar-fotos.jpg"
+   width="200">
+</a>
+<p>PAISAJES</p>
+</center>
+
+</body>
+</html>
